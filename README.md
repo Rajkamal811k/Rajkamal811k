@@ -1,41 +1,41 @@
 <!-- ========================================================== -->
-<!--                  📜 VINTAGE HERO BANNER                    -->
+<!--                  📟 [00] SYSTEM.INIT // HERO BANNER         -->
 <!-- ========================================================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a120b,20:2b1e16,50:8c6239,80:c89d5c,100:1a120b&height=220&section=header&text=RAJ%20KAMAL&fontSize=65&fontColor=f5ebe0&fontAlignY=38&desc=PYTHON%20%7C%20AI%20DEVELOPER&descAlignY=62&descSize=20&descColor=d4c5a9" width="100%" alt="Raj Kamal Hero Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:030d06,30:071f0f,70:0a3818,100:00ff66&height=220&section=header&text=RAJ%20KAMAL&fontSize=65&fontColor=00ff66&fontAlignY=38&desc=%3E_SYS.BOOT%20%7C%20PYTHON%20%26%20AI%20DEVELOPER&descAlignY=62&descSize=20&descColor=73ff9c" width="100%" alt="Raj Kamal Terminal Banner" />
 </p>
 
 <!-- ========================================================== -->
-<!--                  ⏳ TYPING ANIMATION                         -->
+<!--                  ⚡ [01] TERMINAL PROMPT ANIMATION         -->
 <!-- ========================================================== -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Cinzel&size=24&duration=2500&pause=850&color=C89D5C&center=true&vCenter=true&width=900&lines=PYTHON+%26+AI+DEVELOPER+%E2%9A%99%EF%B8%8F;PYTHON+%7C+FASTAPI+%7C+REACT;BUILDING+SMART+WEB+APPLICATIONS;EXPLORING+AI-POWERED+DEVELOPMENT;LEARN+%E2%80%A2+BUILD+%E2%80%A2+IMPROVE" alt="Python and AI Developer Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=28&duration=2500&pause=850&color=00FF66&center=true&vCenter=true&width=900&lines=%3E_whoami%3A+RAJ+KAMAL+%5BPYTHON+%26+AI+DEVELOPER%5D;%3E_load_stack%3A+FASTAPI+%E2%80%A2+REACT.JS+%E2%80%A2+DATABASE;%3E_task%3A+BUILDING+SMART+WEB+APPLICATIONS;%3E_status%3A+EXPLORING+AI-POWERED+DEVELOPMENT;%3E_exec%3A+LEARN+%E2%80%A2+BUILD+%E2%80%A2+DEPLOY+%E2%80%A2+OPTIMIZE" alt="Terminal Typing Animation" />
 </p>
 
 <p align="center">
-  <img src="https://api.visitorbadge.io/api/visitors?path=Rajkamal811k&label=PROFILE%20VIEWS&labelColor=%231a120b&countColor=%23c89d5c&style=for-the-badge" alt="Profile Views" />
+  <img src="https://api.visitorbadge.io/api/visitors?path=Rajkamal811k&label=SYS_VIEWS&labelColor=%23030d06&countColor=%2300ff66&style=for-the-badge" alt="Profile Views" />
   &nbsp;
-  <img src="https://img.shields.io/badge/PYTHON-DEVELOPER-c89d5c?style=for-the-badge&labelColor=1a120b" alt="Python Developer" />
+  <img src="https://img.shields.io/badge/ENV-PYTHON_DEVELOPER-00ff66?style=for-the-badge&labelColor=030d06" alt="Python Developer" />
   &nbsp;
-  <img src="https://img.shields.io/badge/AI-EXPLORER-a67c52?style=for-the-badge&labelColor=1a120b" alt="AI Developer" />
+  <img src="https://img.shields.io/badge/AGENT-AI_EXPLORER-00cc52?style=for-the-badge&labelColor=030d06" alt="AI Developer" />
   &nbsp;
-  <img src="https://img.shields.io/badge/REACT-FRONTEND-6b7f5e?style=for-the-badge&labelColor=1a120b" alt="React Frontend" />
+  <img src="https://img.shields.io/badge/CLIENT-REACT.JS-00aa44?style=for-the-badge&labelColor=030d06" alt="React Frontend" />
 </p>
 
 <!-- ========================================================== -->
-<!--                        ⚜️ ABOUT ME                         -->
+<!--                  🖥️ [02] sys.info // ABOUT ME             -->
 <!-- ========================================================== -->
-<h2 align="center">⚜️ About Me ⚜️</h2>
+<h2 align="center"><code>&gt;_ sys.info // About Me</code></h2>
 
 <table>
 <tr>
 <td width="65%" valign="top">
-<b>📜 Python & AI Developer</b><br><br>
+<b>🤖 &gt; whoami: Python & AI Developer</b><br><br>
 I'm Raj Kamal, a fresher focused on Python development and AI-powered applications. I enjoy building practical web applications, exploring AI tools, and improving my development skills through hands-on projects.<br><br>
-<b>My development focus:</b><br>
+<b>&gt; ./development_focus:</b><br>
 Python → FastAPI → React.js → MySQL / MongoDB<br><br>
 I explore AI-assisted development tools to support my coding, problem-solving, and application-building workflow.<br><br>
-<b>💻 Development Focus:</b>
+<b>💻 &gt; ls -la ./capabilities:</b>
 <ul>
   <li>🐍 <b>Python</b> — Programming fundamentals and application development</li>
   <li>⚡ <b>FastAPI</b> — Backend development and REST API building</li>
@@ -43,23 +43,23 @@ I explore AI-assisted development tools to support my coding, problem-solving, a
   <li>🟨 <b>JavaScript</b> — Modern web application development</li>
   <li>🍃 <b>MongoDB</b> — NoSQL database</li>
   <li>🐬 <b>MySQL</b> — Relational database and SQL queries</li>
-  <li>⚙️ <b>AI Development</b> — Exploring AI tools and AI-assisted workflows</li>
+  <li>🤖 <b>AI Development</b> — Exploring AI tools and AI-assisted workflows</li>
 </ul>
 </td>
 <td width="35%" align="center" valign="middle">
   <img src="https://skillicons.dev/icons?i=python,fastapi,react,mongodb,mysql,js&perline=2" width="190" alt="Python FastAPI React MongoDB MySQL JavaScript" />
   <br><br>
-  <img src="https://img.shields.io/badge/FOCUS-PYTHON%20%26%20AI-c89d5c?style=for-the-badge&labelColor=1a120b" /><br>
-  <img src="https://img.shields.io/badge/BACKEND-FASTAPI-a67c52?style=for-the-badge&labelColor=1a120b" /><br>
-  <img src="https://img.shields.io/badge/DATABASE-SQL%20%26%20NOSQL-6b7f5e?style=for-the-badge&labelColor=1a120b" />
+  <img src="https://img.shields.io/badge/FOCUS-PYTHON%20%26%20AI-00ff66?style=for-the-badge&labelColor=030d06" /><br>
+  <img src="https://img.shields.io/badge/BACKEND-FASTAPI-00cc52?style=for-the-badge&labelColor=030d06" /><br>
+  <img src="https://img.shields.io/badge/DATABASE-SQL%20%26%20NOSQL-00aa44?style=for-the-badge&labelColor=030d06" />
 </td>
 </tr>
 </table>
 
 <!-- ========================================================== -->
-<!--                     📜 TECH STACK                          -->
+<!--                  💾 [03] cat ./tech_stack.json             -->
 <!-- ========================================================== -->
-<h2 align="center">📜 Tech Stack 📜</h2>
+<h2 align="center"><code>&gt;_ cat ./tech_stack.json</code></h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,fastapi,react,js,html,css,mongodb,mysql,nodejs,express&perline=10" alt="Technology Stack" />
@@ -68,7 +68,7 @@ I explore AI-assisted development tools to support my coding, problem-solving, a
 <table align="center">
 <tr>
 <td align="center" width="25%">
-<b>🐍 PYTHON</b><br><br>
+<b>🐍 [01] PYTHON</b><br><br>
 Programming Basics<br>
 Variables & Data Types<br>
 Conditions & Loops<br>
@@ -77,7 +77,7 @@ Functions<br>
 Problem Solving
 </td>
 <td align="center" width="25%">
-<b>⚡ FASTAPI</b><br><br>
+<b>⚡ [02] FASTAPI</b><br><br>
 API Development<br>
 REST API Design<br>
 Request Handling<br>
@@ -85,7 +85,7 @@ Backend Services<br>
 API Integration
 </td>
 <td align="center" width="25%">
-<b>⚛️ REACT.JS</b><br><br>
+<b>⚛️ [03] REACT.JS</b><br><br>
 JSX Syntax<br>
 Reusable Components<br>
 Props & State<br>
@@ -93,7 +93,7 @@ React Hooks<br>
 Responsive Layouts
 </td>
 <td align="center" width="25%">
-<b>🗄️ DATABASE</b><br><br>
+<b>🗄️ [04] DATABASE</b><br><br>
 MongoDB<br>
 MySQL<br>
 CRUD Operations<br>
@@ -104,26 +104,26 @@ SQL Queries
 </table>
 
 <!-- ========================================================== -->
-<!--                     🛠️ DEVELOPER & AI TOOLS                -->
+<!--                  🛠️ [04] which tools --dev --ai           -->
 <!-- ========================================================== -->
-<h2 align="center">🛠️ Developer Tools & AI 🛠️</h2>
+<h2 align="center"><code>&gt;_ which tools --dev --ai</code></h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/VS_Code-4a3525?style=for-the-badge&logo=visual-studio-code&logoColor=f5ebe0" alt="VS Code" />
+  <img src="https://img.shields.io/badge/VS_Code-030d06?style=for-the-badge&logo=visual-studio-code&logoColor=00ff66" alt="VS Code" />
   &nbsp;
-  <img src="https://img.shields.io/badge/Git-8c4b32?style=for-the-badge&logo=git&logoColor=f5ebe0" alt="Git" />
+  <img src="https://img.shields.io/badge/Git-030d06?style=for-the-badge&logo=git&logoColor=00ff66" alt="Git" />
   &nbsp;
-  <img src="https://img.shields.io/badge/GitHub-2b1e16?style=for-the-badge&logo=github&logoColor=f5ebe0" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub-030d06?style=for-the-badge&logo=github&logoColor=00ff66" alt="GitHub" />
   &nbsp;
-  <img src="https://img.shields.io/badge/GitHub_Desktop-382a20?style=for-the-badge&logo=github&logoColor=f5ebe0" alt="GitHub Desktop" />
+  <img src="https://img.shields.io/badge/GitHub_Desktop-030d06?style=for-the-badge&logo=github&logoColor=00ff66" alt="GitHub Desktop" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Postman-a0522d?style=for-the-badge&logo=postman&logoColor=f5ebe0" alt="Postman" />
+  <img src="https://img.shields.io/badge/Postman-030d06?style=for-the-badge&logo=postman&logoColor=00ff66" alt="Postman" />
   &nbsp;
-  <img src="https://img.shields.io/badge/Ollama-1f1610?style=for-the-badge&logo=ollama&logoColor=f5ebe0" alt="Ollama" />
+  <img src="https://img.shields.io/badge/Ollama-030d06?style=for-the-badge&logo=ollama&logoColor=00ff66" alt="Ollama" />
   &nbsp;
-  <img src="https://img.shields.io/badge/Antigravity_IDE-5c3d2e?style=for-the-badge&logoColor=c89d5c" alt="Antigravity" />
+  <img src="https://img.shields.io/badge/Antigravity_IDE-030d06?style=for-the-badge&logoColor=00ff66" alt="Antigravity" />
 </p>
 
 <table align="center">
@@ -156,9 +156,9 @@ Developer Productivity
 </table>
 
 <!-- ========================================================== -->
-<!--                     🌐 MERN STACK                          -->
+<!--                  🌐 [05] tree ./mern_stack/                -->
 <!-- ========================================================== -->
-<h2 align="center">🌐 MERN Stack Ecosystem 🌐</h2>
+<h2 align="center"><code>&gt;_ tree ./mern_stack/</code></h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs&perline=4" alt="MERN Stack" />
@@ -174,13 +174,13 @@ Developer Productivity
 </table>
 
 <p align="center">
-  <b>Exploring full-stack JavaScript development alongside Python backend development.</b>
+  <code>&gt; Exploring full-stack JavaScript development alongside Python backend development.</code>
 </p>
 
 <!-- ========================================================== -->
-<!--                     🧭 CURRENT FOCUS                       -->
+<!--                  🧭 [06] tail -f ./learning_path.log       -->
 <!-- ========================================================== -->
-<h2 align="center">🧭 Current Focus & Learning Path 🧭</h2>
+<h2 align="center"><code>&gt;_ tail -f ./learning_path.log</code></h2>
 
 <table align="center">
 <tr>
@@ -191,46 +191,46 @@ Developer Productivity
 ⚛️ <b>React.js:</b> Building reusable UI components and responsive interfaces<br>
 🗄️ <b>Databases:</b> Working with MySQL and MongoDB<br>
 🌐 <b>Web Development:</b> Building practical full-stack applications<br>
-⚙️ <b>AI Workflows:</b> Exploring Antigravity, Ollama, and AI-assisted development tools
+🤖 <b>AI Workflows:</b> Exploring Antigravity, Ollama, and AI-assisted development tools
 </td>
 </tr>
 </table>
 
 <!-- ========================================================== -->
-<!--                     📊 GITHUB STATS                          -->
+<!--                  📊 [07] git log --stats --streak          -->
 <!-- ========================================================== -->
-<h2 align="center">📊 GitHub Activity & Statistics 📊</h2>
+<h2 align="center"><code>&gt;_ git log --stats --streak</code></h2>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rajkamal811k&background=1a120b&border=c89d5c&stroke=c89d5c&ring=c89d5c&fire=c89d5c&currStreakNum=f5ebe0&sideNums=f5ebe0&currStreakLabel=c89d5c&sideLabels=c89d5c&dates=d4c5a9&hide_border=true" height="175" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rajkamal811k&background=030d06&border=00ff66&stroke=00ff66&ring=00ff66&fire=00ff66&currStreakNum=00ff66&sideNums=73ff9c&currStreakLabel=00ff66&sideLabels=73ff9c&dates=00cc52&hide_border=false" height="175" alt="GitHub Streak" />
 </p>
 
 <!-- ========================================================== -->
-<!--                     🗝️ CONNECT WITH ME                     -->
+<!--                  🗝️ [08] ping -c 3 ./connect_with_me      -->
 <!-- ========================================================== -->
-<h2 align="center">🗝️ Connect With Me 🗝️</h2>
+<h2 align="center"><code>&gt;_ ping -c 3 ./connect_with_me</code></h2>
 
 <p align="center">
   <a href="https://github.com/Rajkamal811k">
-    <img src="https://img.shields.io/badge/GitHub-Rajkamal811k-2b1e16?style=for-the-badge&logo=github&logoColor=c89d5c" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Rajkamal811k-030d06?style=for-the-badge&logo=github&logoColor=00ff66" alt="GitHub" />
   </a>
   &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/raj-kamal-322911318/">
-    <img src="https://img.shields.io/badge/LinkedIn-Raj%20Kamal-5c3d2e?style=for-the-badge&logo=linkedin&logoColor=c89d5c" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Raj%20Kamal-030d06?style=for-the-badge&logo=linkedin&logoColor=00ff66" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;
   <a href="mailto:kamalkrish928@gmail.com">
-    <img src="https://img.shields.io/badge/Email-kamalkrish928%40gmail.com-8c4b32?style=for-the-badge&logo=gmail&logoColor=c89d5c" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-kamalkrish928%40gmail.com-030d06?style=for-the-badge&logo=gmail&logoColor=00ff66" alt="Email" />
   </a>
 </p>
 
 <!-- ========================================================== -->
-<!--                     📜 FOOTER                              -->
+<!--                  📟 [09] SYSTEM.SHUTDOWN // FOOTER         -->
 <!-- ========================================================== -->
 <p align="center">
-  <i>📜 "Turning ideas into useful applications, one project at a time." 📜</i>
+  <code>&gt;_ echo "Turning ideas into useful applications, one project at a time."</code>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&section=footer&color=0:1a120b,20:2b1e16,50:8c6239,80:c89d5c,100:1a120b&animation=twinkling" width="100%" alt="Wavy Footer Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=180&section=footer&color=0:030d06,30:071f0f,70:0a3818,100:00ff66&animation=twinkling" width="100%" alt="Terminal Footer" />
 </p>
