@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="https://api.visitorbadge.io/api/visitors?path=udhithcodes&label=PROFILE%20VIEWS&labelColor=%23090b10&countColor=%2300ff9d&style=for-the-badge" alt="Profile Views" />
+  <img src="https://api.visitorbadge.io/api/visitors?path=Rajkamal811k&label=PROFILE%20VIEWS&labelColor=%23090b10&countColor=%2300ff9d&style=for-the-badge" alt="Profile Views" />
   &nbsp;
   <img src="https://img.shields.io/badge/PYTHON-DEVELOPER-00ff9d?style=for-the-badge&labelColor=090b10" alt="Python Developer" />
   &nbsp;
@@ -202,7 +202,7 @@ Developer Productivity
 <h2 align="center">📊 GitHub Activity & Statistics</h2>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=udhithcodes&theme=tokyonight&hide_border=true" height="175" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rajkamal811k&theme=tokyonight&hide_border=true" height="175" alt="GitHub Streak" />
 </p>
 
 <!-- ========================================================== -->
@@ -211,8 +211,8 @@ Developer Productivity
 <h2 align="center">🔗 Connect With Me</h2>
 
 <p align="center">
-  <a href="https://github.com/udhithcodes">
-    <img src="https://img.shields.io/badge/GitHub-udhithcodes-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://github.com/Rajkamal811k">
+    <img src="https://img.shields.io/badge/GitHub-Rajkamal811k-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/raj-kamal-322911318/">
