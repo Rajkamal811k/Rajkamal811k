@@ -215,7 +215,7 @@ Developer Productivity
     <img src="https://img.shields.io/badge/GitHub-udhithcodes-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/udhith22/?isSelfProfile=true">
+  <a href="https://www.linkedin.com/in/raj-kamal-322911318/">
     <img src="https://img.shields.io/badge/LinkedIn-Raj%20Kamal-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;
