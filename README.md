@@ -2,7 +2,7 @@
 <!--                  📟 [00] SYSTEM.INIT // HERO BANNER         -->
 <!-- ========================================================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:030d06,30:071f0f,70:0a3818,100:00ff66&height=220&section=header&text=RAJ%20KAMAL&fontSize=65&fontColor=00ff66&fontAlignY=38&desc=%3E_SYS.BOOT%20%7C%20PYTHON%20%26%20AI%20DEVELOPER&descAlignY=62&descSize=20&descColor=73ff9c" width="100%" alt="Raj Kamal Terminal Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:030d06,20:071f0f,50:0a3818,80:00ff66,100:030d06&height=220&section=header&text=RAJ%20KAMAL&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=PYTHON%20%7C%20AI%20DEVELOPER&descAlignY=62&descSize=20" width="100%" alt="Raj Kamal Terminal Banner" />
 </p>
 
 <!-- ========================================================== -->
@@ -232,5 +232,5 @@ Developer Productivity
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=180&section=footer&color=0:030d06,30:071f0f,70:0a3818,100:00ff66&animation=twinkling" width="100%" alt="Terminal Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&section=footer&color=0:030d06,20:071f0f,50:0a3818,80:00ff66,100:030d06&animation=twinkling" width="100%" alt="Terminal Footer" />
 </p>
