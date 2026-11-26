@@ -219,8 +219,8 @@ Developer Productivity
     <img src="https://img.shields.io/badge/LinkedIn-Raj%20Kamal-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;
-  <a href="mailto:udhith22@gmail.com">
-    <img src="https://img.shields.io/badge/Email-udhith22%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="mailto:kamalkrish928@gmail.com">
+    <img src="https://img.shields.io/badge/Email-kamalkrish928%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
